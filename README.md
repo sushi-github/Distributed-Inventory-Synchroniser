@@ -69,13 +69,7 @@ git clone https://github.com/<your-username>/distributed-inventory-synchroniser.
 cd distributed-inventory-synchroniser
 ```
 
-2. (Optional) Create and activate a local virtual environment:
-```
-python3 -m venv .venv
-source .venv/bin/activate   # On Windows: .venv\Scripts\activate
-```
-
-3. Run the demonstration suite:
+2. Run the demonstration suite:
 ```
 python synchroniser.py
 ```
